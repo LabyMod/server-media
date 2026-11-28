@@ -3,7 +3,8 @@
   "nice_name": "VoidLight",
   "direct_ip": "voidlight.cloud",
   "server_wildcards": [
-    "%.voidlight.cloud"
+    "%.voidlight.cloud",
+    "%.voidlight.de"
   ],
   "supported_languages": [
     "de"
@@ -13,7 +14,7 @@
     "discord": "https://discord.gg/86XwS6zAcn"
   },
   "discord": {
-    "server_id": "1558197482977099969"
+    "server_id": 1558197482977099969
   },
   "gamemodes": {
     "citybuild": {
