@@ -17,8 +17,7 @@
   "gamemodes": {
     "citybuild": {
       "name": "CityBuild",
-      "color": "#32B52B",
-      "url": "https://meloncity.de"
+      "color": "#32B52B"
     }
   },
   "brand": {
