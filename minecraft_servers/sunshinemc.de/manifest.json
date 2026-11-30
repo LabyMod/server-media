@@ -1,0 +1,8 @@
+{
+  "server_name": "SunshineMC",
+  "wildcards": [
+    "*.sunshinemc.de",
+    "sunshinemc.de"
+  ],
+  "direct_ip": "sunshinemc.de"
+}
