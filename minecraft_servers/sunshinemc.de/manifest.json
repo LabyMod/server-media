@@ -1,9 +1,8 @@
 {
-  "server_name": "sunshinemc",
+  "server_name": "sunshinemc.de",
   "nice_name": "SunshineMC",
   "direct_ip": "sunshinemc.de",
   "server_wildcards": [
-    "%.sunshinemc.de",
-    "sunshinemc.de"
+    "%.sunshinemc.de"
   ]
 }
