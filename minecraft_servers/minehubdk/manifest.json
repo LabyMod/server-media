@@ -2,9 +2,6 @@
   "server_name": "minehubdk",
   "nice_name": "MineHub.dk",
   "direct_ip": "minehub.dk",
-  "server_wildcards": [
-    "%.minehub.dk"
-  ],
   "supported_languages": [
     "da"
   ],
@@ -16,18 +13,15 @@
   "gamemodes": {
     "torvet": {
       "name": "Torvet",
-      "color": "#00AAFF",
-      "command": "/server torvet"
+      "color": "#00AAFF"
     },
     "fabrikken": {
       "name": "Fabrikken",
-      "color": "#FF8C00",
-      "command": "/server fabrikken"
+      "color": "#FF8C00"
     },
     "kolonien": {
       "name": "Kolonien",
-      "color": "#55C83C",
-      "command": "/server kolonien"
+      "color": "#55C83C"
     }
   },
   "location": {
