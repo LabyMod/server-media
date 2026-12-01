@@ -1,7 +1,7 @@
 {
   "server_name": "mizora",
   "nice_name": "Mizora",
-  "direct_ip": "play.mizora.net",
+  "direct_ip": "mizora.net",
   "supported_languages": [
     "de",
     "en"
