@@ -2,9 +2,6 @@
   "server_name": "oasone",
   "nice_name": "oasone",
   "direct_ip": "oasone.com",
-  "server_wildcards": [
-    "%.oasone.com"
-  ],
   "supported_languages": [
     "de",
     "en"
@@ -18,36 +15,6 @@
     "youtube": "https://www.youtube.com/channel/UC6R6DqDCetbhBaezjoy8pIg"
   },
   "gamemodes": {
-    "mmorpg": {
-      "name": "MMORPG",
-      "color": "#42BFFF",
-      "url": "https://www.oasone.com/about",
-      "versions": "1.21.11<*"
-    },
-    "weltbosse": {
-      "name": "Weltbosse",
-      "color": "#ED8E0C",
-      "url": "https://www.oasone.com/wiki/gegner",
-      "versions": "1.21.11<*"
-    },
-    "lavalord": {
-      "name": "Lavalord",
-      "color": "#FF5A1F",
-      "url": "https://www.oasone.com/wiki/gegner",
-      "versions": "1.21.11<*"
-    },
-    "minibosse": {
-      "name": "Minibosse",
-      "color": "#E0533A",
-      "url": "https://www.oasone.com/wiki/gegner",
-      "versions": "1.21.11<*"
-    },
-    "events": {
-      "name": "Live-Events",
-      "color": "#B45CFF",
-      "url": "https://www.oasone.com/events",
-      "versions": "1.21.11<*"
-    },
     "elfen": {
       "name": "Freebuild Elfen",
       "color": "#5BC06B",
@@ -64,18 +31,6 @@
       "name": "Freebuild Zwerge",
       "color": "#C0533A",
       "url": "https://www.oasone.com/wiki/voelker",
-      "versions": "1.21.11<*"
-    },
-    "berufe": {
-      "name": "Berufe",
-      "color": "#A9E8FF",
-      "url": "https://www.oasone.com/wiki/berufe",
-      "versions": "1.21.11<*"
-    },
-    "haustiere": {
-      "name": "Haustiere",
-      "color": "#FFC34A",
-      "url": "https://www.oasone.com/wiki/pets",
       "versions": "1.21.11<*"
     }
   },
