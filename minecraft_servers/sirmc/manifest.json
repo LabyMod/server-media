@@ -2,6 +2,7 @@
   "server_name": "sirmc",
   "nice_name": "SIRMC",
   "direct_ip": "sirmc.de",
+  "supported_languages": ["de"],
   "social": {
     "discord": "https://discord.gg/QMrbZgS5qP"
   },
