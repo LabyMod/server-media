@@ -1,0 +1,39 @@
+{
+  "server_name": "mizora",
+  "nice_name": "Mizora",
+  "direct_ip": "mizora.net",
+  "supported_languages": [
+    "de",
+    "en"
+  ],
+  "social": {
+    "web": "https://mizora.net",
+    "twitter": "mizoranet",
+    "tiktok": "mizora.net",
+    "discord": "https://discord.gg/bbC227BGKb"
+  },
+  "gamemodes": {
+    "duels": {
+      "name": "Duels",
+      "color": "#FFD23F"
+    },
+    "freefall": {
+      "name": "Freefall",
+      "color": "#FF6B6B"
+    },
+    "events": {
+      "name": "Events",
+      "color": "#A855F7"
+    }
+  },
+  "brand": {
+    "primary": "#4F6FD8",
+    "background": "#4F6FD8",
+    "text": "#FFFFFF"
+  },
+  "location": {
+    "city": "Frankfurt",
+    "country": "Germany",
+    "country_code": "DE"
+  }
+}
