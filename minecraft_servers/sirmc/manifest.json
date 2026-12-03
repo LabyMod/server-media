@@ -1,0 +1,22 @@
+{
+  "server_name": "sirmc",
+  "nice_name": "SIRMC",
+  "direct_ip": "sirmc.de",
+  "social": {
+    "discord": "https://discord.gg/QMrbZgS5qP"
+  },
+  "gamemodes": {
+    "citybuild": {
+      "name": "Citybuild",
+      "color": "#55AA55"
+    },
+    "smp": {
+      "name": "SMP",
+      "color": "#D99B38"
+    },
+    "skyblock": {
+      "name": "Skyblock",
+      "color": "#55AAFF"
+    }
+  }
+}
