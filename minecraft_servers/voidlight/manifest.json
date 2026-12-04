@@ -3,17 +3,19 @@
   "nice_name": "VoidLight",
   "direct_ip": "voidlight.cloud",
   "server_wildcards": [
-    "%.voidlight.cloud"
+    "%.voidlight.cloud",
+    "%.voidlight.de"
   ],
   "supported_languages": [
-    "de"
+    "de",
+    "en"
   ],
   "social": {
     "web_support": "https://wiki.voidlight.cloud",
     "discord": "https://discord.gg/86XwS6zAcn"
   },
   "discord": {
-    "server_id": "1558197482977099969"
+    "server_id": 1558197482977099969
   },
   "gamemodes": {
     "citybuild": {
@@ -31,6 +33,10 @@
     "deadline": {
       "name": "DeadLine",
       "color": "#22B9A8"
+    },
+    "chess": {
+      "name": "Chess",
+      "color": "#DEE3E6"
     }
   },
   "chat": {
@@ -45,3 +51,6 @@
   },
   "command_delay": 3000
 }
+
+
+
