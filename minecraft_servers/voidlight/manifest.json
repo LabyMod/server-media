@@ -7,7 +7,8 @@
     "%.voidlight.de"
   ],
   "supported_languages": [
-    "de"
+    "de",
+    "en"
   ],
   "social": {
     "web_support": "https://wiki.voidlight.cloud",
@@ -32,6 +33,10 @@
     "deadline": {
       "name": "DeadLine",
       "color": "#22B9A8"
+    },
+    "chess": {
+      "name": "Chess",
+      "color": "#DEE3E6"
     }
   },
   "chat": {
