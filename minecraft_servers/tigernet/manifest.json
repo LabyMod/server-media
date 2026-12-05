@@ -1,0 +1,8 @@
+{
+  "server_name": "tigernet",
+  "nice_name": "TigerNet",
+  "direct_ip": "play.tigerworld.fun",
+  "supported_languages": ["de"],
+  "gamemodes": {"citybuild": {"name": "CityBuild", "color": "#FFA500"}, "survival": {"name": "Survival", "color": "#41C46A"}},
+  "brand": {"primary": "#FF9900", "background": "#102B2C", "text": "#FFFFFF"}
+}
