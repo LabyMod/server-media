@@ -1,0 +1,22 @@
+{
+  "server_name": "pvpwarcraft",
+  "nice_name": "PvP-WarCraft",
+  "direct_ip": "mc.pvp-warcraft.net",
+  "server_wildcards": [
+    "%.pvp-warcraft.net"
+  ],
+  "supported_languages": ["fr"],
+  "social": {
+    "web": "https://www.pvp-warcraft.net",
+    "web_shop": "https://www.pvp-warcraft.net/boutique",
+    "discord": "https://discord.gg/pvp-warcraft"
+  },
+  "command_delay": 2000,
+  "gamemodes": {
+    "pvpcheat": { "name": "PvPCheat", "color": "#9B4DFF", "command": "/jouer pvpcheat" },
+    "pvpbox": { "name": "PvPBox", "color": "#FFB02E", "command": "/jouer pvpbox" },
+    "mmorpg": { "name": "MMORPG", "color": "#1FD8B0", "command": "/jouer mmorpg" },
+    "donjon": { "name": "Donjon", "color": "#E94B4B", "command": "/jouer donjon" },
+    "noel": { "name": "Noël", "color": "#5FC2FF", "command": "/jouer noel" }
+  }
+}
