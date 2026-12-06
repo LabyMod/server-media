@@ -1,0 +1,22 @@
+{
+  "server_name": "mcwar",
+  "nice_name": "MCWAR",
+  "direct_ip": "mcwar.co",
+  "server_wildcards": [
+    "%.mcwar.co"
+  ],
+  "supported_languages": [
+    "en"
+  ],
+  "social": {
+    "web": "https://www.mcwar.co",
+    "web_shop": "https://www.mcwar.co/store",
+    "discord": "https://discord.gg/c7GkrdM",
+    "youtube": "https://www.youtube.com/@Duq58"
+  },
+  "brand": {
+    "primary": "#eea04e",
+    "background": "#1a1711",
+    "text": "#FFFFFF"
+  }
+}
