@@ -1,0 +1,25 @@
+{
+  "server_name": "irisnetwork",
+  "nice_name": "Iris Network",
+  "direct_ip": "play.iriscraft.org",
+  "server_wildcards": [
+    "%.iriscraft.org"
+  ],
+  "supported_languages": [
+    "en"
+  ],
+  "social": {
+    "web_shop": "https://store.iriscraft.org",
+    "discord": "https://discord.gg/qqpC2RgwpC"
+  },
+  "brand": {
+    "primary": "#C9A0FF",
+    "background": "#3B1A6B",
+    "text": "#FFFFFF"
+  },
+  "location": {
+    "city": "Ashburn",
+    "country": "United States",
+    "country_code": "US"
+  }
+}
