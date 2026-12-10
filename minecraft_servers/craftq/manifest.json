@@ -2,9 +2,6 @@
   "server_name": "craftq",
   "nice_name": "CraftQ",
   "direct_ip": "craftq.de",
-  "server_wildcards": [
-    "%.craftq.de"
-  ],
   "supported_languages": [
     "de"
   ],
