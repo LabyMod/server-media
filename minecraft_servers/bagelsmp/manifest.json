@@ -4,7 +4,9 @@
   "direct_ip": "bagelsmp.com",
   "server_wildcards": [
     "%.bagelsmp.com",
-    "%.bagelsmp.org"
+    "%.bagelsmp.org",
+    "%.baglesmp.com",
+    "%.baglesmp.net"
   ],
   "supported_languages": [
     "en"
