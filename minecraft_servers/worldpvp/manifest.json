@@ -1,11 +1,10 @@
 
 {
-  "server_name": "redeworld",
+  "server_name": "worldpvp",
   "nice_name": "Rede World",
   "direct_ip": "worldpvp.com.br",
   "supported_languages": [
     "pt",
-    "br",
     "pt-BR",
     "pt-PT"
   ],
