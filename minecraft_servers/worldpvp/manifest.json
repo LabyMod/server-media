@@ -1,0 +1,31 @@
+
+{
+  "server_name": "worldpvp",
+  "nice_name": "Rede World",
+  "direct_ip": "worldpvp.com.br",
+  "supported_languages": [
+    "pt",
+    "pt-BR",
+    "pt-PT"
+  ],
+  "social": {
+    "web": "https://worldpvp.com.br",
+    "discord": "https://discord.gg/HB55UMHyeM"
+  },
+  "gamemodes": {
+    "rankup": {
+      "name": "Rankup",
+      "color": "#FFFFFF",
+      "command": "/server rankup"
+    }
+  },
+  "brand": {
+    "primary": "#8A2BE2",
+    "background": "#30105C",
+    "text": "#FFFFFF"
+  },
+  "location": {
+    "country": "Brazil",
+    "country_code": "BR"
+  }
+}
