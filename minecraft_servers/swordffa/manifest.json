@@ -1,0 +1,20 @@
+{
+  "server_name": "swordffa",
+  "nice_name": "SwordFFA.pl",
+  "direct_ip": "swordffa.pl",
+  "supported_languages": [
+    "en",
+    "pl"
+  ],
+  "social": {
+    "discord": "https://discord.gg/swordffa"
+  },
+  "brand": {
+    "primary": "#2eacda"
+  },
+  "location": {
+    "city": "Warsaw",
+    "country": "Poland",
+    "country_code": "PL"
+  }
+}
