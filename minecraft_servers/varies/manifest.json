@@ -1,0 +1,63 @@
+{
+  "server_name": "varies",
+  "nice_name": "Varies",
+  "direct_ip": "play.varies.ae",
+  "server_wildcards": [
+    "%.varies.ae"
+  ],
+  "supported_languages": [
+    "ar",
+    "en"
+  ],
+  "social": {
+	"web_shop": "https://store.varies.ae",
+    "discord": "https://discord.gg/evJYqeNS9s"
+  },
+  "gamemodes": {
+    "duels": {
+      "name": "Duels",
+      "color": "#19E3FF",
+      "versions": "1.8<*"
+    },
+    "prison": {
+      "name": "Prison",
+      "color": "#FF8A1F",
+      "versions": "1.21.11<*"
+    },
+    "pvp": {
+      "name": "PvP",
+      "color": "#FF3049",
+      "versions": "1.8<*"
+    },
+    "survivalgames": {
+      "name": "Survival Games",
+      "color": "#4DFF7C",
+      "versions": "1.8<*"
+    },
+    "arcade": {
+      "name": "Arcade",
+      "color": "#FFE53B",
+      "versions": "1.8<*"
+    },
+	"privatesg": {
+      "name": "Private Survival Games",
+      "color": "#0E2E17",
+      "versions": "1.8<*"
+    },
+	"partyduels": {
+      "name": "partyduels",
+      "color": "#04007D",
+      "versions": "1.8<*"
+    },
+    "creative": {
+      "name": "Creative",
+      "color": "#153B06",
+      "versions": "1.8<*"
+    }
+  },
+  "brand": {
+    "primary": "#12052E",
+    "background": "#7A14FF",
+    "text": "#FFFFFF"
+  }
+}
