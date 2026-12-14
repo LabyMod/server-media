@@ -1,0 +1,17 @@
+{
+  "server_name": "mercyfall",
+  "nice_name": "Mercyfall",
+  "direct_ip": "mercyfall.net",
+  "supported_languages": [
+    "en",
+    "de"
+  ],
+  "social": {
+    "discord": "https://discord.gg/uVwQAXVhbJ"
+  },
+  "brand": {
+    "primary": "#E3A33B",
+    "background": "#0D080F",
+    "text": "#FFFFFF"
+  }
+}
