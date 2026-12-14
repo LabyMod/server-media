@@ -1,12 +1,9 @@
-
 {
   "server_name": "worldpvp",
   "nice_name": "Rede World",
   "direct_ip": "worldpvp.com.br",
   "supported_languages": [
-    "pt",
-    "pt-BR",
-    "pt-PT"
+    "pt"
   ],
   "social": {
     "web": "https://worldpvp.com.br",
