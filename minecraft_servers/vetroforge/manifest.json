@@ -15,6 +15,38 @@
     "web": "https://vetroforge.net",
     "discord": "https://discord.gg/hpFZcnNyWG"
   },
+  "gamemodes": {
+    "factions": {
+      "name": "Factions",
+      "color": "#2FD3FF",
+      "url": "https://vetroforge.net"
+    },
+    "raids": {
+      "name": "Raids",
+      "color": "#FF5A5A",
+      "url": "https://vetroforge.net"
+    },
+    "warzone": {
+      "name": "Warzone",
+      "color": "#FFB347",
+      "url": "https://vetroforge.net"
+    },
+    "events": {
+      "name": "Events",
+      "color": "#4CE08A",
+      "url": "https://vetroforge.net"
+    },
+    "bosses": {
+      "name": "Bosses",
+      "color": "#B57CFF",
+      "url": "https://vetroforge.net"
+    },
+    "duels": {
+      "name": "Duels",
+      "color": "#FF7AC6",
+      "url": "https://vetroforge.net"
+    }
+  },
   "brand": {
     "primary": "#2FD3FF",
     "background": "#121D38",
