@@ -1,0 +1,42 @@
+{
+  "server_name": "flipsyy",
+  "nice_name": "Flipsy SMP",
+  "direct_ip": "flipsyy.de",
+  "server_wildcards": [
+    "%.flipsyy.de"
+  ],
+  "supported_languages": [
+    "de",
+    "en"
+  ],
+  "social": {
+    "web": "https://flipsyy.de",
+    "web_support": "https://flipsyy.de/support/",
+    "youtube": "https://www.youtube.com/@FIipsy",
+    "discord": "https://dc.flipsyy.de",
+    "twitch": "https://twitch.flipsyy.de",
+    "tiktok": "https://tiktok.flipsyy.de",
+    "instagram": "https://insta.flipsyy.de"
+  },
+  "brand": {
+    "primary": "#FFAA00",
+    "background": "#121620",
+    "text": "#FFFFFF"
+  },
+  "gamemodes": {
+    "smp": {
+      "name": "Flipsyy SMP",
+      "url": "https://flipsyy.de",
+      "command": "/spawn",
+      "versions": "1.21<*",
+      "color": "#FFAA00"
+    },
+    "pvp": {
+      "name": "PvP-Arena",
+      "url": "https://flipsyy.de",
+      "command": "/pvp",
+      "versions": "1.21<*",
+      "color": "#E83920"
+    }
+  }
+}
