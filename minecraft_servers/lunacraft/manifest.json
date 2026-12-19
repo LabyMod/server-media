@@ -1,0 +1,31 @@
+{
+  "server_name": "lunacraft",
+  "nice_name": "LunaCraft",
+  "direct_ip": "play.lunacraft.eu",
+  "server_wildcards": [
+    "%.lunacraft.eu"
+  ],
+  "supported_languages": [
+    "de"
+  ],
+  "social": {
+    "web": "https://www.lunacraft.eu",
+    "web_shop": "https://www.lunacraft.eu/shop",
+    "discord": "https://discord.gg/aYQMZQJuBS"
+  },
+  "discord": {
+    "server_id": 1571078876036079737,
+    "rename_to_minecraft_name": false
+  },
+  "gamemodes": {
+    "citybuild": {
+      "name": "CityBuild",
+      "color": "#C084FC"
+    }
+  },
+  "brand": {
+    "primary": "#9333EA",
+    "background": "#0D061D",
+    "text": "#FFFFFF"
+  }
+}
