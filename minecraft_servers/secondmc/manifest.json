@@ -1,0 +1,27 @@
+{
+  "server_name": "secondmc",
+  "nice_name": "SecondMC",
+  "direct_ip": "secondmc.de",
+  "server_wildcards": ["%.secondmc.de"],
+  "supported_languages": ["de"],
+  "social": {
+    "web": "https://vote.secondmc.de",
+    "web_shop": "https://shop.secondmc.de",
+    "discord": "https://discord.gg/eheTKHy9e3"
+  },
+  "gamemodes": {
+    "citybuild": {
+      "name": "CityBuild",
+      "color": "#7C3AED"
+    }
+  },
+  "brand": {
+    "primary": "#7C3AED",
+    "background": "#0B0712",
+    "text": "#FFFFFF"
+  },
+  "location": {
+    "country": "France",
+    "country_code": "FR"
+  }
+}
