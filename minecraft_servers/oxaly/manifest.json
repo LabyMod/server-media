@@ -1,0 +1,66 @@
+{
+  "server_name": "oxaly",
+  "nice_name": "Oxaly Network",
+  "direct_ip": "mc.oxaly.net",
+  "server_wildcards": [
+    "%.oxaly.net"
+  ],
+  "supported_languages": [
+    "es"
+  ],
+  "social": {
+    "web": "https://oxaly.net",
+    "web_shop": "https://oxaly.net/tienda",
+    "web_support": "https://oxaly.net/wiki/empezar/preguntas-frecuentes",
+    "tiktok": "oxaly.network",
+    "discord": "https://discord.gg/MZUBCzc8wg",
+    "youtube": "https://www.youtube.com/@OxalyNetwork"
+  },
+  "gamemodes": {
+    "survival": {
+      "name": "Survival",
+      "color": "#3FE0D0",
+      "url": "https://oxaly.net/juegos/survival",
+      "command": "/queue survival"
+    },
+    "kbffa": {
+      "name": "Knockback FFA",
+      "color": "#3FE0D0",
+      "url": "https://oxaly.net/juegos/kbffa",
+      "command": "/queue kbffa"
+    },
+    "quake": {
+      "name": "QuakeCraft",
+      "color": "#3FE0D0",
+      "url": "https://oxaly.net/juegos/quake",
+      "command": "/quake join"
+    },
+    "splatoon": {
+      "name": "Splatoon",
+      "color": "#3FE0D0",
+      "url": "https://oxaly.net/juegos/splatoon",
+      "command": "/splat join"
+    },
+    "crystalhunt": {
+      "name": "Crystal Hunt",
+      "color": "#3FE0D0",
+      "url": "https://oxaly.net/juegos/crystalhunt",
+      "command": "/crystalhunt join"
+    },
+    "pvp": {
+      "name": "Lobby PvP",
+      "color": "#3FE0D0",
+      "url": "https://oxaly.net/juegos/pvp"
+    }
+  },
+  "discord": {
+    "server_id": 1305314189010665515,
+    "rename_to_minecraft_name": false
+  },
+  "brand": {
+    "primary": "#A17FF0",
+    "background": "#3FE0D0",
+    "text": "#1B1638"
+  },
+  "user_stats": "https://oxaly.net/player/{userName}"
+}
