@@ -1,7 +1,7 @@
 {
-  "server_name": "bb-blockbuster",
-  "nice_name": "BB-Blockbuster",
-  "direct_ip": "bb-blockbuster.de",
+  "server_name": "bb_blockbuster",
+  "nice_name": "BB_Blockbuster",
+  "direct_ip": "bb-blockbuster.de:25558",
   "server_wildcards": [
     "%.bb-blockbuster.de"
   ],
