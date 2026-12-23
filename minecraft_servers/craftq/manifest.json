@@ -1,0 +1,26 @@
+{
+  "server_name": "craftq",
+  "nice_name": "CraftQ",
+  "direct_ip": "craftq.de",
+  "supported_languages": [
+    "de"
+  ],
+  "social": {
+    "web": "https://craftq.de",
+    "web_shop": "https://craftq.de/shop",
+    "web_support": "https://wiki.craftq.de",
+    "discord": "https://discord.gg/Z2R28CR8Gd"
+  },
+  "discord": {
+    "server_id": 1514938588721057853
+  },
+  "brand": {
+    "primary": "#4aa3ff",
+    "background": "#1f6fd1",
+    "text": "#ffffff"
+  },
+  "location": {
+    "country": "Germany",
+    "country_code": "DE"
+  }
+}

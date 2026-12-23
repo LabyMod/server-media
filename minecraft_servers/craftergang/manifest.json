@@ -1,12 +1,14 @@
 {
   "server_name": "craftergang",
-  "nice_name": "Craftergang.DE | Bedrock & Java 1.8 Minigames",
-  "direct_ip": "craftergang.de",
+  "nice_name": "Craftergang.net | Bedrock & Java 1.8 Minigames",
+  "direct_ip": "craftergang.net",
   "supported_languages": [
     "de",
     "en",
     "es",
-    "it"
+    "it",
+    "pt",
+    "pl"
   ],
   "social": {
     "discord": "https://discord.gg/ThCt8Pq",
@@ -16,23 +18,29 @@
     "instagram": "craftergang"
   },
   "gamemodes": {
-    "crafterbreak": {
-      "name": "Crafterbreak",
-      "color": "#07F0E0",
-      "command": "/gametp crafterbreak",
-      "versions": "1.7<*"
-    },
-    "ironprotect": {
-      "name": "IRONPROTECT",
-      "color": "#2f3d4c",
-      "command": "/gametp ironprotect",
+    "cores": {
+      "name": "Cores",
+      "color": "#00ffff",
+      "command": "/gametp cores",
       "versions": "1.7<*"
     },
     "getdown": {
       "name": "GetDown",
-      "color": "#07F0E0",
+      "color": "#66ff66",
       "command": "/gametp getdown",
       "versions": "1.7<*"
+    },
+    "cookies": {
+      "name": "Cookies",
+      "color": "#cc6600",
+      "command": "/gametp cookies",
+      "versions": "1.7<*"
+    },
+    "craftersmp": {
+      "name": "CrafterSMP",
+      "color": "#f705ab",
+      "command": "/gametp survival",
+      "versions": "1.21.8<*"
     },
     "uhcbingo": {
       "name": "UHCBingo",
@@ -40,16 +48,22 @@
       "command": "/gametp uhcbingo",
       "versions": "1.7<*"
     },
-    "cookies": {
-      "name": "Cookies",
-      "color": "#07F0E0",
-      "command": "/gametp cookies",
-      "versions": "1.7<*"
-    },
     "blockhunt": {
       "name": "BlockHunt",
-      "color": "#27E0F5",
+      "color": "#6600ff",
       "command": "/gametp blockhunt",
+      "versions": "1.7<*"
+    },
+    "crafterbreak": {
+      "name": "Crafterbreak",
+      "color": "#07F0E0",
+      "command": "/gametp crafterbreak",
+      "versions": "1.7<*"
+    },
+    "woolbattleroyale": {
+      "name": "WoolBattleRoyale",
+      "color": "#1BCFCC",
+      "command": "/gametp wbr",
       "versions": "1.7<*"
     },
     "minefighter": {
@@ -64,6 +78,24 @@
       "command": "/gametp wu",
       "versions": "1.7<*"
     },
+    "lavaescape": {
+      "name": "LavaEscape",
+      "color": "#CFB71B",
+      "command": "/gametp lavaescape",
+      "versions": "1.7<*"
+    },
+    "ironprotect": {
+      "name": "IRONPROTECT",
+      "color": "#2f3d4c",
+      "command": "/gametp ironprotect",
+      "versions": "1.7<*"
+    },
+    "dragonescape": {
+      "name": "DragonEscape",
+      "color": "#CF1BAE",
+      "command": "/gametp dragonescape",
+      "versions": "1.7<*"
+    },
     "superbreakblocks": {
       "name": "SuperBreakBlocks",
       "color": "#bf1077",
@@ -71,21 +103,15 @@
       "versions": "1.7<*"
     },
     "switchffa": {
-      "name": "SFFA",
+      "name": "SwitchFFA",
       "color": "#07F0E1",
       "command": "/gametp sffa",
       "versions": "1.7<*"
     },
     "cb": {
-      "name": "CB 1.8 & 1.16.5",
+      "name": "CB 1.8 & 1.20.6",
       "color": "#0d6914",
       "command": "/gametp cb1",
-      "versions": "1.7<*"
-    },
-    "duels": {
-      "name": "Ultimate Duels",
-      "color": "#d506b8",
-      "command": "/gametp duels",
       "versions": "1.7<*"
     },
     "mlgrush": {
@@ -99,12 +125,6 @@
       "color": "#f7df05",
       "command": "/gametp spvp",
       "versions": "1.7<*"
-    },
-    "survival": {
-      "name": "Survival",
-      "color": "#f705ab",
-      "command": "/gametp survival",
-      "versions": "1.21.8<*"
     }
   },
   "chat": {
@@ -113,7 +133,7 @@
     ]
   },
   "discord": {
-    "server_id": 251791624483373060,
+    "server_id": 251791624483373056,
     "rename_to_minecraft_name": false
   },
   "brand": {
@@ -126,5 +146,5 @@
     "country": "Germany",
     "country_code": "DE"
   },
-  "yt_trailer": "QWnybdjH2Xw"
+  "yt_trailer": "QhspScU2xro"
 }
