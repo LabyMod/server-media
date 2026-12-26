@@ -4,25 +4,13 @@
   "direct_ip": "placemc.de",
   "supported_languages": ["de"],
   "gamemodes": {
-    "knockback": {
-      "name": "Knockback",
-      "color": "#9F27F5",
-      "command": "/join Knockback-1"
-    },
-    "cursed_battle": {
-      "name": "Cursed-Battle-1",
-      "color": "#9F27F5",
-      "command": "/join Cursed-Battle-1"
-    },
-    "plobby": {
-      "name": "PServer Lobby",
-      "color": "#9F27F5",
-      "command": "/join PLobby-1"
+    "captive": {
+      "name": "Captive",
+      "color": "#0DDAF8",
+      "command": "/join Captive-1"
     }
   },
   "social": {
-    "web": "https://forum.placemc.de",
-    "discord": "https://discord.gg/placemc",
-    "teamspeak": "placemc.de"
+    "discord": "https://discord.gg/Pbz4UsvBgc"
   }
 }
