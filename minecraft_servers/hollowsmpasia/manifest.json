@@ -1,0 +1,22 @@
+{
+  "server_name": "hollowsmpasia",
+  "nice_name": "Hollow SMP",
+  "direct_ip": "hollowsmp.asia",
+  "server_wildcards": ["%.hollowsmp.asia"],
+  "supported_languages": ["vi"],
+  "social": {
+    "discord": "https://discord.gg/hollow-smp"
+  },
+  "discord": {
+    "server_id": 1579514837455736862
+  },
+  "brand": {
+    "primary": "#8B2FE0",
+    "background": "#2A1145",
+    "text": "#FFFFFF"
+  },
+  "location": {
+    "country": "Vietnam",
+    "country_code": "VN"
+  }
+}
