@@ -1,0 +1,22 @@
+{
+  "server_name": "redstoneog",
+  "nice_name": "RedstoneOG",
+  "direct_ip": "redstoneog.com",
+  "server_wildcards": [
+    "%.redstoneog.com"
+  ],
+  "social": {
+    "discord": "https://discord.gg/YzRq6bgSSC"
+  },
+  "brand": {
+    "primary": "#E02020",
+    "background": "#7A0F0F",
+    "text": "#FFFFFF"
+  },
+  "gamemodes": {
+    "redstonepvp": {
+      "name": "RedstonePvP",
+      "color": "#E02020"
+    }
+  }
+}
