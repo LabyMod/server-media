@@ -1,0 +1,13 @@
+{
+  "server_name": "minenight",
+  "nice_name": "MineNight",
+  "direct_ip": "minenight.de",
+  "social": {
+    "web": "https://minenight.de"
+  },
+  "brand": {
+    "primary": "#4B63C4",
+    "background": "#101C38",
+    "text": "#FFFFFF"
+  }
+}
