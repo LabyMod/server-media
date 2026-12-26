@@ -1,55 +1,74 @@
 {
-   "server_name":"endertime",
-   "nice_name":"EnderTime",
-   "direct_ip":"endertime.net",
-   "supported_languages":[
-      "en",
-      "de"
-   ],
-   "yt_trailer": "rE_Dqakp8NM",
-   "command_delay": 3000,
-   "social":{
-      "twitter":"EnderTimeNET",
-      "tiktok":"endertimenetwork",
-      "discord":"https://discord.gg/G3qr5dpadU",
-      "youtube":"https://www.youtube.com/channel/UCEhzB2xkBtEPaIjD1LpxGpA",
-      "web":"https://endertime.net",
-      "web_support":"https://endertime.net/support"
-   },
-   "discord":{
-      "server_id":1104040356204523641,
-      "rename_to_minecraft_name":false
-   },
-   "location":{
-      "city":"Frankfurt",
-      "country":"Germany",
-      "country_code":"DE"
-   },
-   "brand": {
-      "primary": "#4a2770",
-      "background": "#4a2770",
-      "text": "#FFFFFF"
+  "server_name": "endertime",
+  "nice_name": "EnderTime",
+  "direct_ip": "endertime.net",
+  "supported_languages": [
+    "en",
+    "de"
+  ],
+  "yt_trailer": "rE_Dqakp8NM",
+  "command_delay": 3000,
+  "social": {
+    "twitter": "EnderTimeNET",
+    "tiktok": "endertimenetwork",
+    "discord": "https://discord.gg/peQcjzNYpH",
+    "youtube": "https://www.youtube.com/channel/UCEhzB2xkBtEPaIjD1LpxGpA",
+    "web": "https://endertime.net",
+    "web_support": "https://endertime.net/wiki",
+    "web_shop": "https://endertime.net/shop"
   },
-   "gamemodes":{
-      "terra":{
-         "name":"Terra",
-         "color":"#84ff6c",
-         "versions":"1.20<*"
-      },
-      "kbffa":{
-         "name":"KBFFA",
-         "color":"#ffac63",
-         "versions":"1.20<*"
-      },
-      "creative":{
-         "name":"Creative",
-         "color":"#73c2ff",
-         "versions":"1.20<*"
-      },
-      "oitc":{
-         "name":"OITC",
-         "color":"#ffac63",
-         "versions":"1.20<*"
-      }
-   }
+  "discord": {
+    "server_id": 1104040356204523641,
+    "rename_to_minecraft_name": false
+  },
+  "location": {
+    "city": "Frankfurt",
+    "country": "Germany",
+    "country_code": "DE"
+  },
+  "brand": {
+    "primary": "#8a2be2",
+    "background": "#4b1475",
+    "text": "#FFFFFF"
+  },
+  "gamemodes": {
+    "lobby": {
+      "name": "Lobby",
+      "color": "#8A2BE2"
+    },
+    "skyblock": {
+      "name": "Skyblock",
+      "color": "#55C1FF",
+      "command": "/play skyblock"
+    },
+    "build": {
+      "name": "Bauserver",
+      "color": "#FFAA00"
+    },
+    "prophunt": {
+      "name": "PropHunt",
+      "color": "#C9A27A",
+      "command": "/play prophunt"
+    },
+    "destruction": {
+      "name": "Destruction",
+      "color": "#F28A6A",
+      "command": "/play destruction"
+    },
+    "arcade": {
+      "name": "Arcade",
+      "color": "#F2D27A",
+      "command": "/play arcade"
+    }
+  },
+  "party": {
+    "invite": "/party invite {userName}",
+    "accept": "/party accept {userName}",
+    "leave": "/party leave",
+    "kick": "/party kick {userName}",
+    "disband": "/party delete",
+    "transfer": "/party promote {userName}",
+    "warp": "/party warp",
+    "jump": "/party jump"
+  }
 }
