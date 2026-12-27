@@ -1,0 +1,12 @@
+{
+  "server_name": "loyalsmp",
+  "nice_name": "LoyalSMP",
+  "direct_ip": "loyalsmp.de",
+  "supported_languages": [
+    "de"
+  ],
+  "social": {
+    "web": "https://loyalsmp.de",
+    "discord": "https://discord.gg/eQxdWvAD2R"
+  }
+}
