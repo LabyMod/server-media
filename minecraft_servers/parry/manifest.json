@@ -1,0 +1,35 @@
+{
+  "server_name": "parry",
+  "nice_name": "ParryMC",
+  "direct_ip": "parry.men",
+  "server_wildcards": [
+    "%.parry.men"
+  ],
+  "supported_languages": [
+    "en"
+  ],
+  "social": {
+    "web": "https://parry.men",
+    "discord": "https://discord.gg/8d2wM52fXg"
+  },
+  "brand": {
+    "primary": "#EBAE4A",
+    "background": "#1C1511",
+    "text": "#F5EAD5"
+  },
+  "location": {
+    "city": "London",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "gamemodes": {
+    "practice": {
+      "name": "PvP Practice",
+      "color": "#EBAE4A"
+    },
+    "minigames": {
+      "name": "Minigames",
+      "color": "#EBAE4A"
+    }
+  }
+}
