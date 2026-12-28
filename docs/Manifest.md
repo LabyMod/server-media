@@ -42,9 +42,10 @@ them.
 * Required values are: `server_name`, `nice_name` & `direct_ip`
 
 ### Chat object
-| Key               | Description                             | Example value |
-|-------------------|-----------------------------------------|---------------|
-| `message_formats` | Regex for chat messages sent by players | See below     |
+| Key                      | Description                                    | Example value                                       |
+|--------------------------|------------------------------------------------|-----------------------------------------------------|
+| `message_formats`        | Regex for chat messages sent by players        | See below                                           |
+| `direct_message_formats` | Regex for private messages, like from `/msg`   | [Direct message formats](#direct-message-formats)   |
 ```json
 [
   "^§[a-f0-9](?<level>\\d+)(| §[a-f0-9](?<rank>\\S+)) §e(?<sender>[a-zA-Z0-9_]{2,16}) §f(?<message>.*)$"
@@ -60,6 +61,39 @@ them.
 | Any color or formatting code          | `§[a-fk-or0-9]`                                                                                           |
 | Any color or formatting code in a row | Zero or one: `(§[a-fk-or0-9])?`<br/>At least one: `(§[a-fk-or0-9])+`<br/>Zero or more: `(§[a-fk-or0-9])*` |
 | Player name                           | `[a-zA-Z0-9_]{2,16}`                                                                                      |
+
+#### Direct message formats
+
+The Laby Client can collect private messages in their own chat tab. It already knows the vanilla `/msg` messages and
+the formats of common plugins. If your server shows private messages differently, add your formats here.
+
+| Key        | Description                                                                 | Example value |
+|------------|-----------------------------------------------------------------------------|---------------|
+| `incoming` | Regex for private messages the player receives                              | See below     |
+| `outgoing` | Regex for private messages the player sends                                 | See below     |
+| `command`  | Command to write a private message, the Laby Client adds the name and text | `"/msg"`      |
+
+```json
+"direct_message_formats": {
+  "command": "/msg",
+  "incoming": [
+    "^§8\\[§e(?<player>[a-zA-Z0-9_]{2,16}) §7» §eme§8\\] §f(?<message>.*)$"
+  ],
+  "outgoing": [
+    "^§8\\[§eme §7» §e(?<player>[a-zA-Z0-9_]{2,16})§8\\] §f(?<message>.*)$"
+  ]
+}
+```
+
+- Each format needs the group `player`: the **other** player of the conversation, not the sender. `message` is the
+  text. Both may contain color codes, the Laby Client removes them.
+- The Laby Client checks the formats against the message with its color codes, like `message_formats`. Start a format
+  with `^` and end it with `$`, otherwise it may also match a part of a normal chat message.
+- `incoming` is checked before `outgoing`, so the two have to look different, e.g. by their words or colors. A format
+  cannot know the name of the player, so `[Sender » Receiver]` in both directions does not work.
+- For a direction with formats, the Laby Client only uses yours. Leave a list out to keep the built-in detection for
+  that direction.
+- `command` has to take a name, like `/msg` or `/tell`. Reply commands like `/r` do not work.
 
 ### Gamemode object
 
@@ -157,7 +191,16 @@ like https://labymod.net/dc are only supported for partner servers. The invite m
   "chat": {
     "message_formats": [
       "^§[a-f0-9](?<level>\\d+)( \\||§8 \\|) §[a-f0-9](?<sender>[a-zA-Z0-9_]{2,16})§r§7: §f(?<message>.*)$"
-    ]
+    ],
+    "direct_message_formats": {
+      "command": "/msg",
+      "incoming": [
+        "^§8\\[§e(?<player>[a-zA-Z0-9_]{2,16}) §7» §eme§8\\] §f(?<message>.*)$"
+      ],
+      "outgoing": [
+        "^§8\\[§eme §7» §e(?<player>[a-zA-Z0-9_]{2,16})§8\\] §f(?<message>.*)$"
+      ]
+    }
   },
   "discord": {
     "server_id": 260471731809026048,

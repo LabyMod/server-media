@@ -1,0 +1,113 @@
+{
+  "server_name": "teamfitz",
+  "nice_name": "Team Fitz",
+  "direct_ip": "team-fitz.de",
+  "supported_languages": [
+    "de",
+    "en",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "ro",
+    "nl",
+    "da",
+    "sv",
+    "no",
+    "pl",
+    "ru",
+    "tr",
+    "fi",
+    "zh",
+    "ja",
+    "ko"
+  ],
+  "social": {
+    "web_shop": "https://team-fitz.tebex.store",
+    "discord": "https://discord.gg/5XvNPr8nfX"
+  },
+  "gamemodes": {
+    "bedwars": {
+      "name": "BedWars",
+      "color": "#FF5555",
+      "versions": "26.3<*"
+    },
+    "skywars": {
+      "name": "SkyWars",
+      "color": "#55FFFF",
+      "versions": "26.3<*"
+    },
+    "heroarena": {
+      "name": "Hero Arena",
+      "color": "#9B7BFF",
+      "versions": "26.3<*"
+    },
+    "partygames": {
+      "name": "Party Games",
+      "color": "#FF6FB5",
+      "versions": "26.3<*"
+    },
+    "saeulensturm": {
+      "name": "Säulensturm",
+      "color": "#3FD0C9",
+      "versions": "26.3<*"
+    },
+    "shadowhunt": {
+      "name": "Shadow Hunt",
+      "color": "#AA0000",
+      "versions": "26.3<*"
+    },
+    "1v1": {
+      "name": "1v1",
+      "color": "#FFFF55",
+      "versions": "26.3<*"
+    },
+    "jumpleague": {
+      "name": "Jump League",
+      "color": "#A5E03A",
+      "versions": "26.3<*"
+    },
+    "survivalgames": {
+      "name": "Survival Games",
+      "color": "#00AA00",
+      "versions": "26.3<*"
+    },
+    "beaconclash": {
+      "name": "Beacon Clash",
+      "color": "#5555FF",
+      "versions": "26.3<*"
+    },
+    "federfight": {
+      "name": "Feder Fight",
+      "color": "#FF55FF",
+      "versions": "26.3<*"
+    },
+    "getdown": {
+      "name": "GetDown",
+      "color": "#55FF55",
+      "versions": "26.3<*"
+    },
+    "cookietower": {
+      "name": "Cookie Tower",
+      "color": "#FFAA00",
+      "versions": "26.3<*"
+    },
+    "baubattle": {
+      "name": "Bau-Battle",
+      "color": "#FFB02E",
+      "versions": "26.3<*"
+    }
+  },
+  "brand": {
+    "primary": "#0A6CF0",
+    "background": "#0D2A5C",
+    "text": "#FFFFFF"
+  },
+  "party": {
+    "invite": "/party invite {userName}",
+    "accept": "/party accept {userName}",
+    "leave": "/party leave",
+    "kick": "/party kick {userName}",
+    "transfer": "/party promote {userName}"
+  }
+}

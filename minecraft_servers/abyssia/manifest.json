@@ -1,0 +1,29 @@
+{
+  "server_name": "abyssia",
+  "nice_name": "Abyssia",
+  "direct_ip": "abyssia.it",
+  "supported_languages": [
+    "it",
+    "en",
+    "es"
+  ],
+  "social": {
+    "web": "https://abyssia.it",
+    "discord": "https://discord.gg/bvR9KHdzrT"
+  },
+  "gamemodes": {
+    "prison": {
+      "name": "Prison",
+      "color": "#1FC8C8"
+    }
+  },
+  "brand": {
+    "primary": "#1FC8C8",
+    "background": "#0A1A3A",
+    "text": "#FFFFFF"
+  },
+  "location": {
+    "country": "Italy",
+    "country_code": "IT"
+  }
+}
