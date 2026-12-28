@@ -2,5 +2,15 @@
   "server_name": "lumoramc",
   "nice_name": "LumoraMC",
   "direct_ip": "analyzing-around.tun.ply.gg",
-  "supported_languages": ["de"]
+  "supported_languages": ["de"],
+  "gamemodes": {
+    "citybuild": {
+      "name": "CityBuild",
+      "color": "#008FE8"
+    },
+    "survival": {
+      "name": "Survival",
+      "color": "#2ECC71"
+    }
+  }
 }
