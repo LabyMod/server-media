@@ -1,0 +1,38 @@
+{
+  "server_name": "kayfre_media",
+  "nice_name": "KayFre media",
+  "direct_ip": "mc.kayfre-media.eu",
+  "server_wildcards": [
+    "%.kayfre-media.eu"
+  ],
+  "supported_languages": [
+    "de"
+  ],
+  "brand": {
+    "primary": "#C69734",
+    "background": "#111111",
+    "text": "#FFFFFF"
+  },
+  "gamemodes": {
+    "citybuild": {
+      "name": "CityBuild",
+      "color": "#C69734"
+    },
+    "community": {
+      "name": "Community",
+      "color": "#E5B84B"
+    },
+    "events": {
+      "name": "Events",
+      "color": "#FFA500"
+    },
+    "minigames": {
+      "name": "Minigames",
+      "color": "#32CD32"
+    }
+  },
+  "location": {
+    "country": "Germany",
+    "country_code": "DE"
+  }
+}
