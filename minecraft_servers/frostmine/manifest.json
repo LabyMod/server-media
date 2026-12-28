@@ -1,0 +1,11 @@
+{
+  "server_name": "frostmine",
+  "nice_name": "FrostMine",
+  "direct_ip": "frostmine.net",
+  "supported_languages": [
+    "de"
+  ],
+  "social": {
+    "web": "https://frostmine.net"
+  }
+}
