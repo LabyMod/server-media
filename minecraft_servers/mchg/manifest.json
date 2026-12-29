@@ -1,0 +1,21 @@
+{
+  "server_name": "mchg",
+  "nice_name": "MCHG Hardcore Games",
+  "direct_ip": "playmchg.com",
+  "supported_languages": [
+    "en"
+  ],
+  "social": {
+    "web": "https://playmchg.com",
+    "discord": "https://discord.gg/BZutvuEgWj"
+  },
+  "brand": {
+    "primary": "#B02C22",
+    "background": "#5E1A14",
+    "text": "#FFFFFF"
+  },
+  "location": {
+    "country": "United States",
+    "country_code": "US"
+  }
+}
