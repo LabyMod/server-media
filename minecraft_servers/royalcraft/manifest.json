@@ -1,0 +1,23 @@
+{
+  "server_name": "royalcraft",
+  "nice_name": "RoyalCraft",
+  "direct_ip": "jogar.royalcraft.top",
+  "server_wildcards": [
+    "%.royalcraft.top"
+  ],
+  "supported_languages": [
+    "pt"
+  ],
+  "social": {
+    "web": "https://royalcraft.top",
+    "web_shop": "https://royalcraft.top/loja",
+    "tiktok": "_royalcraft",
+    "discord": "https://discord.com/invite/JP6f4K8CFf",
+    "youtube": "https://www.youtube.com/@RoyalCraftOficial"
+  },
+  "brand": {
+    "primary": "#FF7A2A",
+    "background": "#B34700",
+    "text": "#FFFFFF"
+  }
+}
