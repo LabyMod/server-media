@@ -1,0 +1,35 @@
+{
+  "server_name": "mchg",
+  "nice_name": "MCHG Hardcore Games",
+  "direct_ip": "playmchg.com",
+  "supported_languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt"
+  ],
+  "social": {
+    "web": "https://playmchg.com",
+    "web_support": "https://playmchg.com/#faq",
+    "discord": "https://discord.gg/BZutvuEgWj"
+  },
+  "brand": {
+    "primary": "#B02C22",
+    "background": "#5E1A14",
+    "text": "#FFFFFF"
+  },
+  "gamemodes": {
+    "hardcoregames": {
+      "name": "Hardcore Games",
+      "color": "#B02C22",
+      "url": "https://playmchg.com/kits",
+      "versions": "1.8<1.8.9"
+    }
+  },
+  "user_stats": "https://playmchg.com/stats/{userName}",
+  "location": {
+    "country": "United States",
+    "country_code": "US"
+  }
+}
