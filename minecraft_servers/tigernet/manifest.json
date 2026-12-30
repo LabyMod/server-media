@@ -4,8 +4,8 @@
   "direct_ip": "play.tigerworld.fun",
   "supported_languages": ["de"],
   "social": {
-    "web": "https://play.tigerworld.fun/vote/",
-    "web_shop": "https://play.tigerworld.fun/shop/",
+    "web": "https://play.tigerworld.fun/vote",
+    "web_shop": "https://play.tigerworld.fun/shop",
     "discord": "https://discord.gg/mZpEEvHPQj"
   },
   "gamemodes": {
