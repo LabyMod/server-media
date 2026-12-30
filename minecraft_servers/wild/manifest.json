@@ -1,0 +1,43 @@
+{
+  "server_name": "wild",
+  "nice_name": "WildMC",
+  "direct_ip": "wildmc.com.br",
+  "supported_languages": ["pt"],
+  "social": {
+    "web": "https://wildmc.com.br/",
+    "web_shop": "https://wildmc.com.br/",
+    "discord": "https://discord.gg/jHWhWkVrAx",
+    "youtube": "https://www.youtube.com/@StudiosWildMC"
+  },
+  "gamemodes": {
+    "academy": {
+      "name": "Academy",
+      "color": "#1E88E5",
+      "command": "/play academy"
+    },
+    "hardcoregames": {
+      "name": "HardcoreGames",
+      "color": "#D32F2F",
+      "command": "/play hg"
+    },
+    "duels": {
+      "name": "Duels",
+      "color": "#8E24AA",
+      "command": "/play duels"
+    }
+  },
+  "discord": {
+    "server_id": 1297255170891186176,
+    "rename_to_minecraft_name": false
+  },
+  "brand": {
+    "primary": "#00AA00",
+    "background": "#FFAA00",
+    "text": "#FFFFFF"
+  },
+  "location": {
+    "city": "São Paulo",
+    "country": "Brasil",
+    "country_code": "BR"
+  }
+}
