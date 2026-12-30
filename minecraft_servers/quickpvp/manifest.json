@@ -1,0 +1,50 @@
+{
+  "server_name": "quickpvp",
+  "nice_name": "QuickPvP",
+  "direct_ip": "quickpvp.de",
+  "supported_languages": ["de"],
+  "social": {
+    "discord": "https://discord.gg/WfK9rtyEnY"
+  },
+  "brand": {
+    "primary": "#B44C14",
+    "background": "#2C1B14",
+    "text": "#FFF4E8"
+  },
+  "location": {
+    "country": "Germany",
+    "country_code": "DE"
+  },
+  "gamemodes": {
+    "gungame": {
+      "name": "GunGame",
+      "color": "#FFFF55",
+      "versions": "1.8<*"
+    },
+    "ffa": {
+      "name": "FFA",
+      "color": "#FF5555",
+      "versions": "1.8<*"
+    },
+    "rushdown": {
+      "name": "Rushdown",
+      "color": "#55FFFF",
+      "versions": "1.8<*"
+    },
+    "nodamage": {
+      "name": "NoDamage",
+      "color": "#FF55FF",
+      "versions": "1.8<*"
+    },
+    "jumpleague": {
+      "name": "JumpLeague",
+      "color": "#55FF55",
+      "versions": "1.8<*"
+    },
+    "survival": {
+      "name": "Survival",
+      "color": "#00AA00",
+      "versions": "26.1.2<*"
+    }
+  }
+}
