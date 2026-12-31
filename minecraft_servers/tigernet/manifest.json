@@ -3,6 +3,15 @@
   "nice_name": "TigerNet",
   "direct_ip": "play.tigerworld.fun",
   "supported_languages": ["de"],
-  "gamemodes": {"citybuild": {"name": "CityBuild", "color": "#FFA500"}, "survival": {"name": "Survival", "color": "#41C46A"}},
-  "brand": {"primary": "#FF9900", "background": "#102B2C", "text": "#FFFFFF"}
+  "social": {
+    "web": "https://play.tigerworld.fun/vote",
+    "web_shop": "https://play.tigerworld.fun/shop",
+    "discord": "https://discord.gg/mZpEEvHPQj"
+  },
+  "gamemodes": {
+    "citybuild": {"name": "CityBuild", "color": "#FFA500"},
+    "survival": {"name": "Survival", "color": "#41C46A"}
+  },
+  "brand": {"primary": "#FF9900", "background": "#102B2C", "text": "#FFFFFF"},
+  "location": {"city": "Nuremberg", "country": "Germany", "country_code": "DE"}
 }
