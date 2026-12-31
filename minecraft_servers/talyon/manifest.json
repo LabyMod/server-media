@@ -1,0 +1,15 @@
+{
+  "server_name": "talyon",
+  "nice_name": "Talyon",
+  "direct_ip": "play.talyon.org",
+  "supported_languages": [
+    "en"
+  ],
+  "social": {
+    "web": "https://talyon.org"
+  },
+  "brand": {
+    "background": "#14171B",
+    "text": "#D1D1CD"
+  }
+}
