@@ -1,0 +1,29 @@
+{
+  "server_name": "minestarnetwork",
+  "nice_name": "Minestar Network",
+  "direct_ip": "minestar.me",
+  "server_wildcards": [
+    "%.minestar.me"
+  ],
+  "supported_languages": [
+    "es"
+  ],
+  "social": {
+    "web": "https://tienda.minestar.me/servidor.html",
+    "web_shop": "https://tienda.minestar.me/",
+    "tiktok": "vicentity_mc",
+    "youtube": "https://www.youtube.com/@MinestarNetwork"
+  },
+  "gamemodes": {
+    "survival": {
+      "name": "Survival",
+      "color": "#94F14D",
+      "versions": "1.21.9<*"
+    }
+  },
+  "brand": {
+    "primary": "#FFD21F",
+    "background": "#C47400",
+    "text": "#FFFFFF"
+  }
+}
