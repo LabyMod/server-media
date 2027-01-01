@@ -1,0 +1,15 @@
+{
+  "server_name": "blocksquared",
+  "nice_name": "BlockSquared",
+  "direct_ip": "blocksquared.net",
+  "supported_languages": ["de"],
+  "social": {
+    "web": "https://info-blocksquared.net",
+    "discord": "https://discord.gg/blocksquared"
+  },
+  "brand": {
+    "primary": "#00AAAA",
+    "background": "#0B1416",
+    "text": "#FFFFFF"
+  }
+}

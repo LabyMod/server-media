@@ -1,0 +1,51 @@
+{
+  "server_name": "oasone",
+  "nice_name": "oasone",
+  "direct_ip": "oasone.com",
+  "supported_languages": [
+    "de",
+    "en"
+  ],
+  "social": {
+    "web": "https://www.oasone.com",
+    "web_shop": "https://www.oasone.com/shop",
+    "web_support": "https://www.oasone.com/faq",
+    "discord": "https://discord.gg/6DdYTZtPx4",
+    "tiktok": "oasone",
+    "youtube": "https://www.youtube.com/channel/UC6R6DqDCetbhBaezjoy8pIg"
+  },
+  "gamemodes": {
+    "elfen": {
+      "name": "Freebuild Elfen",
+      "color": "#5BC06B",
+      "url": "https://www.oasone.com/wiki/voelker",
+      "versions": "1.21.11<*"
+    },
+    "menschen": {
+      "name": "Freebuild Menschen",
+      "color": "#E8B04A",
+      "url": "https://www.oasone.com/wiki/voelker",
+      "versions": "1.21.11<*"
+    },
+    "zwerge": {
+      "name": "Freebuild Zwerge",
+      "color": "#C0533A",
+      "url": "https://www.oasone.com/wiki/voelker",
+      "versions": "1.21.11<*"
+    }
+  },
+  "discord": {
+    "server_id": 1158816879310278736,
+    "rename_to_minecraft_name": false
+  },
+  "brand": {
+    "primary": "#42BFFF",
+    "background": "#0A3689",
+    "text": "#F8FCFF"
+  },
+  "location": {
+    "country": "Germany",
+    "country_code": "DE"
+  },
+  "yt_trailer": "1vQuUtWXb5E"
+}

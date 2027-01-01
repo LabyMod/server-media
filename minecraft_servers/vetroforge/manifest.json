@@ -1,0 +1,23 @@
+{
+  "server_name": "vetroforge",
+  "nice_name": "VetroForge",
+  "direct_ip": "play.vetroforge.net",
+  "server_wildcards": [
+    "%.vetroforge.net"
+  ],
+  "supported_languages": [
+    "de",
+    "en",
+    "fr",
+    "nl"
+  ],
+  "social": {
+    "web": "https://vetroforge.net",
+    "discord": "https://discord.gg/hpFZcnNyWG"
+  },
+  "brand": {
+    "primary": "#2FD3FF",
+    "background": "#121D38",
+    "text": "#FFFFFF"
+  }
+}

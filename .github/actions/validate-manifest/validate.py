@@ -24,6 +24,9 @@ USERNAME_SOCIAL_KEYS = ['twitter', 'tiktok', 'facebook', 'instagram', 'teamspeak
 URL_SOCIAL_KEYS = ['web', 'web_shop', 'web_support', 'youtube', 'discord']
 BRAND_KEYS = ['primary', 'background', 'text']
 GAMEMODE_KEYS = ['name', 'color', 'url', 'command', 'versions']
+DIRECT_MESSAGE_KEYS = ['command', 'incoming', 'outgoing']
+# They write to whoever the server picks, so the Laby Client never uses them for a reply
+REPLY_COMMANDS = ['r', 'reply']
 ALLOWED_KEYS = {
     None: REQUIRED_KEYS + ['server_wildcards', 'supported_languages', 'social', 'gamemodes', 'chat', 'discord',
                            'brand', 'location', 'yt_trailer', 'user_stats', 'command_delay', 'party'],
@@ -31,7 +34,7 @@ ALLOWED_KEYS = {
     'discord': ['server_id', 'rename_to_minecraft_name'],
     'brand': BRAND_KEYS,
     'location': ['city', 'country', 'country_code'],
-    'chat': ['message_formats'],
+    'chat': ['message_formats', 'direct_message_formats'],
 }
 MAINTENANCE_KEYWORDS = ['maintenance', 'wartung', 'mantenimiento', 'manutenção', 'manutencao']
 
@@ -42,6 +45,8 @@ LANGUAGE = re.compile(r'^[a-z]{2}(?:-[A-Za-z]{2,3})?$')
 SERVER_NAME = re.compile(r'^[a-z0-9]+$')
 GAMEMODE_KEY = re.compile(r'^[a-z0-9_-]+$')
 YOUTUBE_ID = re.compile(r'^[A-Za-z0-9_-]{11}$')
+# A named group in Java, (?<name>...), but not a lookbehind like (?<=...) or (?<!...)
+JAVA_NAMED_GROUP = re.compile(r'(?<!\\)\(\?<([A-Za-z][A-Za-z0-9]*)>')
 # A domain or IPv4 address, optionally with a port. Case is checked separately
 HOSTNAME = re.compile(r'^(?=[^:]{1,253}(?::\d{1,5})?$)(?:(?!-)[a-z0-9-]{1,63}(?<!-)\.)+[a-z0-9-]{1,63}(?::\d{1,5})?$',
                       re.IGNORECASE)
@@ -218,6 +223,9 @@ def validate_manifest(path, is_new, report):
 
     if 'chat' in data and 'message_formats' in data['chat']:
         check_chat(data['chat']['message_formats'], report)
+
+    if 'chat' in data and 'direct_message_formats' in data['chat']:
+        check_direct_messages(data['chat']['direct_message_formats'], report)
 
     if 'command_delay' in data and data['command_delay'] < 0:
         report.error('- `command_delay` has to be a positive number in milliseconds (`command_delay`)')
@@ -403,6 +411,70 @@ def check_chat(message_format, report):
                     'Please make sure it is the right regex for **your server**!')
     if message_format in ('', '-'):
         report.error('- Please remove the empty key **message_formats** or fill in information.')
+
+
+def check_direct_messages(formats, report):
+    if not isinstance(formats, dict):
+        report.error('- `chat.direct_message_formats` has to be an object. Please recheck the '
+                     f'[direct message formats]({DOCS_URL}#direct-message-formats).')
+        return
+
+    for key in formats:
+        if key not in DIRECT_MESSAGE_KEYS:
+            report.error(f'- Unknown key **{key}**, allowed are: {", ".join(DIRECT_MESSAGE_KEYS)} '
+                         f'(`chat.direct_message_formats.{key}`)')
+
+    if 'command' in formats:
+        command = formats['command']
+        name = command.strip().removeprefix('/') if isinstance(command, str) else ''
+        if not name or any(c.isspace() or c in '/§' for c in name):
+            report.error('- The direct message command has to be a single command without arguments, '
+                         'e.g. `/msg` (`chat.direct_message_formats.command`)')
+        elif name.lower() in REPLY_COMMANDS:
+            report.error(f'- `/{name}` writes to the last partner, the Laby Client needs a command that takes a '
+                         'name, e.g. `/msg` (`chat.direct_message_formats.command`)')
+
+    patterns = {}
+    for direction in ['incoming', 'outgoing']:
+        if direction not in formats:
+            continue
+        values = formats[direction]
+        if not isinstance(values, list) or not all(isinstance(value, str) for value in values):
+            report.error(f'- `chat.direct_message_formats.{direction}` has to be a list of texts')
+            continue
+        for value in values:
+            if value.strip() in ('', '-'):
+                report.error(f'- Please remove the empty format or fill in information '
+                             f'(`chat.direct_message_formats.{direction}`)')
+                continue
+            pattern = check_direct_message_format(value, direction, report)
+            if pattern is not None:
+                patterns.setdefault(value, []).append(direction)
+
+    if not any(formats.get(direction) for direction in ['incoming', 'outgoing']):
+        report.error('- Please add formats to `incoming`, `outgoing` or both (`chat.direct_message_formats`)')
+
+    for value, directions in patterns.items():
+        if len(set(directions)) > 1:
+            report.error(f'- The format `{value}` is in `incoming` and `outgoing`. The Laby Client checks '
+                         '`incoming` first, so it never finds an outgoing message with it. A format has to tell the '
+                         'direction apart, e.g. by its words or colors (`chat.direct_message_formats`)')
+
+
+def check_direct_message_format(value, direction, report):
+    # The Laby Client compiles the format as a Java regular expression
+    try:
+        pattern = re.compile(JAVA_NAMED_GROUP.sub(r'(?P<\1>', value))
+    except re.error as error:
+        report.error(f'- `{value}` is not a valid regular expression: {error} '
+                     f'(`chat.direct_message_formats.{direction}`)')
+        return None
+
+    if 'player' not in pattern.groupindex:
+        report.error(f'- The format `{value}` needs a group `(?<player>...)` for the other player, '
+                     f'the Laby Client ignores it otherwise (`chat.direct_message_formats.{direction}`)')
+        return None
+    return pattern
 
 
 def check_gamemodes(gamemodes, directory, is_new, report):
