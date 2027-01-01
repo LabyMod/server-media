@@ -1,0 +1,25 @@
+{
+  "server_name": "hyleaf",
+  "nice_name": "Hyleaf",
+  "direct_ip": "play.hyleaf.fr",
+  "server_wildcards": [
+    "%.hyleaf.fr",
+    "%.hyleaf.net"
+  ],
+  "supported_languages": ["fr", "en", "es", "pt", "de", "tr", "pl", "it"],
+  "social": {
+    "web": "https://hyleaf.fr",
+    "web_shop": "https://hyleaf.fr/fr/store",
+    "web_support": "https://hyleaf.fr/fr/wiki/faq",
+    "discord": "https://discord.gg/hyleaf"
+  },
+  "brand": {
+    "primary": "#FFB81C",
+    "background": "#0F5F7E",
+    "text": "#FFFFFF"
+  },
+  "discord": {
+    "server_id": 1014471449219710996,
+    "rename_to_minecraft_name": false
+  }
+}
