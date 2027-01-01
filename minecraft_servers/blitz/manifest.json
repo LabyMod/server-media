@@ -1,0 +1,105 @@
+{
+  "server_name": "blitz",
+  "nice_name": "blitz.rip",
+  "direct_ip": "blitz.rip",
+  "server_wildcards": [
+    "%.blitz.rip"
+  ],
+  "supported_languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "tr",
+    "nl",
+    "pl"
+  ],
+  "social": {
+    "web": "https://blitz.rip",
+    "web_shop": "https://blitz.rip/store",
+    "web_support": "https://blitz.rip/support",
+    "twitter": "BlitzRip",
+    "youtube": "https://www.youtube.com/channel/UCXcbsxR7HHdjdU2iMBV9yiQ",
+    "discord": "https://discord.gg/blitzrip"
+  },
+  "gamemodes": {
+    "cores": {
+      "name": "Cores",
+      "color": "#FFE039",
+      "url": "https://blitz.rip/games#cores",
+      "versions": "1.8<*"
+    },
+    "bedwars": {
+      "name": "BedWars",
+      "color": "#EF4444",
+      "url": "https://blitz.rip/games#bedwars",
+      "versions": "1.8<*"
+    },
+    "skywars": {
+      "name": "SkyWars",
+      "color": "#22C55E",
+      "url": "https://blitz.rip/games#skywars",
+      "versions": "1.8<*"
+    },
+    "skywarsffa": {
+      "name": "SkyWarsFFA",
+      "color": "#06B6D4",
+      "url": "https://blitz.rip/games#skywarsffa",
+      "versions": "1.8<*"
+    },
+    "ffahardcore": {
+      "name": "FFA Hardcore",
+      "color": "#F59E0B",
+      "url": "https://blitz.rip/games#ffa",
+      "versions": "1.8<*"
+    },
+    "gungame": {
+      "name": "GunGame",
+      "color": "#D946EF",
+      "url": "https://blitz.rip/games#gungame",
+      "versions": "1.8<*"
+    },
+    "practice": {
+      "name": "Practice",
+      "color": "#38BDF8",
+      "url": "https://blitz.rip/games#practice",
+      "versions": "1.8<*"
+    },
+    "hangout": {
+      "name": "Hangout",
+      "color": "#4ADE80",
+      "url": "https://blitz.rip/games#hangout",
+      "versions": "1.8<*"
+    }
+  },
+  "chat": {
+    "message_formats": [
+      "^(?:§[a-f0-9]\\[[^\\]\\r\\n]+\\] )?§[a-f0-9][✫✬✭✮✯](?<level>\\d+) §8┃ (?:§[a-fk-or0-9])+(?<sender>[a-zA-Z0-9_]{2,16})§8: (?:§[a-fk-or0-9])+(?<message>.*)$"
+    ]
+  },
+  "discord": {
+    "server_id": 1577746786049724417,
+    "rename_to_minecraft_name": false
+  },
+  "brand": {
+    "primary": "#FFE039",
+    "background": "#101010",
+    "text": "#FFFFFF"
+  },
+  "location": {
+    "city": "Roubaix",
+    "country": "France",
+    "country_code": "FR"
+  },
+  "user_stats": "https://blitz.rip/player/{userName}",
+  "party": {
+    "invite": "/party invite {userName}",
+    "accept": "/party accept {userName}",
+    "leave": "/party leave",
+    "kick": "/party kick {userName}",
+    "disband": "/party disband",
+    "transfer": "/party promote {userName}",
+    "warp": "/party warp",
+    "jump": "/party jump"
+  }
+}
