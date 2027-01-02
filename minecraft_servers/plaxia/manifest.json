@@ -1,0 +1,26 @@
+{
+  "server_name": "plaxia",
+  "nice_name": "PLAXIA Network",
+  "direct_ip": "plaxia.net",
+  "supported_languages": ["de"],
+  "social": {
+    "web": "https://plaxia.net",
+    "web_shop": "https://shop.plaxia.net",
+    "twitter": "plaxianetwork",
+    "tiktok": "plaxianetwork",
+    "instagram": "plaxianetwork",
+    "discord": "https://discord.gg/plaxianetwork",
+    "youtube": "https://youtube.com/@plaxianetwork"
+  },
+  "gamemodes": {
+    "citybuild": {
+      "name": "CityBuild",
+      "color": "#3546FF"
+    }
+  },
+  "brand": {
+    "primary": "#3546FF",
+    "background": "#171B39",
+    "text": "#FFFFFF"
+  }
+}
